@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Brew & Bloom | Our Menu</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="site-header">
+
+        <a class="logo" href="index.html">
+            Brew <span>&</span> Bloom
+        </a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a class="active" href="menu.html">Our Menu</a>
+            <a href="about.html">Our Story</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <section class="page-heading">
+
+            <p class="eyebrow">SOMETHING FOR EVERY MOOD</p>
+
+            <h1>Our Menu</h1>
+
+            <p>Simple favourites, made thoughtfully.</p>
+
+        </section>
+
+        <section class="menu-layout section">
+
+            <div>
+
+                <div class="menu-category">
+
+                    <h2>Coffee & Espresso</h2>
+
+                    <article class="menu-item">
+                        <div>
+                            <h3>Espresso</h3>
+                            <p>Rich, balanced and beautifully simple.</p>
+                        </div>
+                        <strong>Rs. 350</strong>
+                    </article>
+
+                    <article class="menu-item">
+                        <div>
+                            <h3>Cappuccino</h3>
+                            <p>Espresso with steamed milk and soft foam.</p>
+                        </div>
+                        <strong>Rs. 550</strong>
+                    </article>
+
+                    <article class="menu-item">
+                        <div>
+                            <h3>Café Latte</h3>
+                            <p>Smooth espresso with creamy steamed milk.</p>
+                        </div>
+                        <strong>Rs. 600</strong>
+                    </article>
+
+                    <article class="menu-item">
+                        <div>
+                            <h3>Cold Brew</h3>
+                            <p>Slow-steeped coffee, served chilled.</p>
+                        </div>
+                        <strong>Rs. 650</strong>
+                    </article>
+
+                </div>
+
+                <div class="menu-category">
+
+                    <h2>Bakery Favourites</h2>
+
+                    <article class="menu-item">
+                        <div>
+                            <h3>Butter Croissant</h3>
+                            <p>Flaky, golden and baked fresh.</p>
+                        </div>
+                        <strong>Rs. 400</strong>
+                    </article>
+
+                    <article class="menu-item">
+                        <div>
+                            <h3>Chocolate Brownie</h3>
+                            <p>Deep chocolate flavour with a soft centre.</p>
+                        </div>
+                        <strong>Rs. 450</strong>
+                    </article>
+
+                </div>
+
+            </div>
+
+            <!-- JavaScript Calculator -->
+
+            <div class="calculator-card">
+
+                <p class="eyebrow">PLAN YOUR ORDER</p>
+
+                <h2>Order Calculator</h2>
+
+                <p class="calculator-intro">
+                    Choose an item and quantity to calculate
+                    your estimated order price.
+                </p>
+
+                <label for="drink">Select Your Item</label>
+
+                <select id="drink">
+
+                    <option value="350">Espresso - Rs. 350</option>
+
+                    <option value="550">Cappuccino - Rs. 550</option>
+
+                    <option value="600">Café Latte - Rs. 600</option>
+
+                    <option value="650">Cold Brew - Rs. 650</option>
+
+                    <option value="400">Butter Croissant - Rs. 400</option>
+
+                    <option value="450">Chocolate Brownie - Rs. 450</option>
+
+                </select>
+
+                <label for="quantity">Enter Quantity</label>
+
+                <input
+                    type="number"
+                    id="quantity"
+                    min="1"
+                    max="20"
+                    value="1"
+                >
+
+                <button
+                    class="button button-full"
+                    type="button"
+                    onclick="calculateOrder()"
+                >
+                    Calculate Total
+                </button>
+
+                <p id="result" class="result" aria-live="polite">
+                    Your estimated total will appear here.
+                </p>
+
+                <small class="note">
+                    Prices are illustrative for this student project.
+                </small>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+
+        <a class="logo logo-light" href="index.html">
+            Brew <span>&</span> Bloom
+        </a>
+
+        <p>Freshly brewed. Thoughtfully served.</p>
+
+        <small>© 2026 Brew & Bloom. Student Website Project.</small>
+
+    </footer>
+
+</body>
+</html>

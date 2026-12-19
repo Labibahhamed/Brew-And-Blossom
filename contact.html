@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Brew & Bloom | Contact</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="site-header">
+
+        <a class="logo" href="index.html">
+            Brew <span>&</span> Bloom
+        </a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="menu.html">Our Menu</a>
+            <a href="about.html">Our Story</a>
+            <a href="gallery.html">Gallery</a>
+            <a class="active" href="contact.html">Contact</a>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <section class="page-heading">
+
+            <p class="eyebrow">WE WOULD LOVE TO HEAR FROM YOU</p>
+
+            <h1>Say Hello</h1>
+
+            <p>Questions, feedback or just want to talk coffee?</p>
+
+        </section>
+
+        <section class="contact-layout section">
+
+            <div class="contact-info">
+
+                <p class="eyebrow">COME FIND US</p>
+
+                <h2>Let's make your day a little better.</h2>
+
+                <p>
+                    Have a question or suggestion?
+                    We would love to hear from you.
+                    Get in touch with our café.
+                </p>
+
+                <div class="contact-detail">
+                    <strong>Address</strong>
+                    <span>12 Garden Street, Lahore, Pakistan</span>
+                </div>
+
+                <div class="contact-detail">
+                    <strong>Email</strong>
+                    <span>hello@brewandbloom.example</span>
+                </div>
+
+                <div class="contact-detail">
+                    <strong>Opening Hours</strong>
+                    <span>Monday - Sunday: 9:00 AM - 10:00 PM</span>
+                </div>
+
+            </div>
+
+            <form class="contact-form"
+                onsubmit="event.preventDefault(); document.getElementById('form-message').textContent='Thank you! Your sample message has been received.';">
+
+                <label for="name">Your Name</label>
+
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Enter your name"
+                    required
+                >
+
+                <label for="email">Email Address</label>
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Enter your email"
+                    required
+                >
+
+                <label for="message">Your Message</label>
+
+                <textarea
+                    id="message"
+                    rows="5"
+                    placeholder="Write your message here"
+                    required
+                ></textarea>
+
+                <button class="button button-full" type="submit">
+                    Send Message
+                </button>
+
+                <p id="form-message" class="result"></p>
+
+                <small class="note">
+                    This is a demonstration form and does not
+                    send information to a server.
+                </small>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+
+        <a class="logo logo-light" href="index.html">
+            Brew <span>&</span> Bloom
+        </a>
+
+        <p>Freshly brewed. Thoughtfully served.</p>
+
+        <small>© 2026 Brew & Bloom. Student Website Project.</small>
+
+    </footer>
+
+</body>
+</html>
